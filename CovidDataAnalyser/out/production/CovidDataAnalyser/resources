@@ -1,0 +1,4 @@
+
+db.url=jdbc:mysql://localhost:3306/covid_analysis?useSSL=false&serverTimezone=UTC
+db.user=root
+db.password=
